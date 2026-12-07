@@ -1,5 +1,7 @@
 # Local voice agent
 
+![Tests](https://github.com/Srujankowluru/local-voice-agent/actions/workflows/tests.yml/badge.svg)
+
 <p align="center">
   <strong>A local voice assistant with an MCP tool layer and hybrid retrieval</strong><br/>
   <em>FastAPI · Ollama · Whisper · Piper · Chroma · MCP</em>
