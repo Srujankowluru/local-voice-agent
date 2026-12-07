@@ -1,0 +1,274 @@
+{
+  "microphone": [
+    {
+      "device": "plughw:0,10",
+      "latency_ms": 2117.9,
+      "rms": 26,
+      "path": "data/captures-v2/mic-plughw-0,10.wav",
+      "bytes": 64044,
+      "sample_rate": 16000,
+      "channels": 1,
+      "sample_width": 2,
+      "frames": 32000,
+      "duration_s": 2.0,
+      "silent": false,
+      "speech_detected": false
+    },
+    {
+      "device": "plughw:0,1",
+      "latency_ms": 2046.8,
+      "rms": 0,
+      "path": "data/captures-v2/mic-plughw-0,1.wav",
+      "bytes": 64044,
+      "sample_rate": 16000,
+      "channels": 1,
+      "sample_width": 2,
+      "frames": 32000,
+      "duration_s": 2.0,
+      "silent": true,
+      "speech_detected": false
+    }
+  ],
+  "whisper": {
+    "model": "medium",
+    "device": "cuda",
+    "compute_type": "float16",
+    "fallback_error": null,
+    "process": "subprocess"
+  },
+  "silence": {
+    "error": null,
+    "transcript": {
+      "text": "",
+      "latency_ms": 279.7,
+      "model": "medium",
+      "device": "cuda",
+      "compute_type": "float16",
+      "fallback_error": null,
+      "language": "en",
+      "audio": {
+        "path": "data/captures-v2/in-silence.wav",
+        "bytes": 32044,
+        "sample_rate": 16000,
+        "channels": 1,
+        "sample_width": 2,
+        "frames": 16000,
+        "duration_s": 1.0,
+        "silent": true
+      },
+      "decoder": "wave module resampled to 16 kHz mono float32; PyAV was not used"
+    }
+  },
+  "turns": [
+    {
+      "name": "conversation",
+      "prompt": "Hello. What can you help me with?",
+      "transcript": "Hello, what can you help me with?",
+      "whisper_ms": 2091.9,
+      "tools": [],
+      "reply": "Hello! I can help you with calculations, setting timers, managing tasks, sending messages, checking the weather, and more. How can I assist you today? If you have a specific request, feel free to ask!",
+      "agent_ms": 3664.3,
+      "piper": {
+        "latency_ms": 462.3,
+        "device": "cpu",
+        "voice": "data/voices/en_US-lessac-medium.onnx",
+        "path": "data/captures-v2/out-conversation.wav",
+        "bytes": 551468,
+        "sample_rate": 22050,
+        "channels": 1,
+        "sample_width": 2,
+        "frames": 275712,
+        "duration_s": 12.504,
+        "silent": false
+      },
+      "output": {
+        "path": "data/captures-v2/out-conversation.wav",
+        "bytes": 551468,
+        "sample_rate": 22050,
+        "channels": 1,
+        "sample_width": 2,
+        "frames": 275712,
+        "duration_s": 12.504,
+        "silent": false,
+        "playable": true
+      },
+      "synth_error": null,
+      "success": true
+    },
+    {
+      "name": "calculation",
+      "prompt": "What is (2 plus 3) times 4?",
+      "transcript": "What is 2 plus 3 times 4?",
+      "whisper_ms": 285.5,
+      "tools": [
+        {
+          "name": "calculate",
+          "args": {
+            "expression": "2 + 3 * 4"
+          },
+          "result": "14"
+        }
+      ],
+      "reply": "The result of 2 plus 3 times 4 is 14.",
+      "agent_ms": 1230.9,
+      "piper": {
+        "latency_ms": 119.4,
+        "device": "cpu",
+        "voice": "data/voices/en_US-lessac-medium.onnx",
+        "path": "data/captures-v2/out-calculation.wav",
+        "bytes": 134188,
+        "sample_rate": 22050,
+        "channels": 1,
+        "sample_width": 2,
+        "frames": 67072,
+        "duration_s": 3.042,
+        "silent": false
+      },
+      "output": {
+        "path": "data/captures-v2/out-calculation.wav",
+        "bytes": 134188,
+        "sample_rate": 22050,
+        "channels": 1,
+        "sample_width": 2,
+        "frames": 67072,
+        "duration_s": 3.042,
+        "silent": false,
+        "playable": true
+      },
+      "synth_error": null,
+      "success": true
+    },
+    {
+      "name": "retrieval",
+      "prompt": "What is the torque limit of pump P-7?",
+      "transcript": "What is the torque limit of pump P7?",
+      "whisper_ms": 317.0,
+      "tools": [
+        {
+          "name": "search_docs",
+          "args": {
+            "query": "torque limit of pump P7"
+          },
+          "result": "[pump-p7] The torque limit of pump P-7 is 42 Nm. Stop the pump above that torque.\n[torque-wrench] The torque wrench TW-1 is set to 42 Nm for the pump P-7 coupling bolts.\n[duty] The duty point of pump P-7 is 40 m3/h at 28 m head."
+        }
+      ],
+      "reply": "The torque limit of pump P7 is 42 Nm. This value is also the setting for the torque wrench TW-1 used on the coupling bolts of pump P7.",
+      "agent_ms": 2036.5,
+      "piper": {
+        "latency_ms": 325.0,
+        "device": "cpu",
+        "voice": "data/voices/en_US-lessac-medium.onnx",
+        "path": "data/captures-v2/out-retrieval.wav",
+        "bytes": 388140,
+        "sample_rate": 22050,
+        "channels": 1,
+        "sample_width": 2,
+        "frames": 194048,
+        "duration_s": 8.8,
+        "silent": false
+      },
+      "output": {
+        "path": "data/captures-v2/out-retrieval.wav",
+        "bytes": 388140,
+        "sample_rate": 22050,
+        "channels": 1,
+        "sample_width": 2,
+        "frames": 194048,
+        "duration_s": 8.8,
+        "silent": false,
+        "playable": true
+      },
+      "synth_error": null,
+      "success": true
+    },
+    {
+      "name": "task",
+      "prompt": "Add a task to inspect the pump.",
+      "transcript": "Add a task to inspect the pump.",
+      "whisper_ms": 311.4,
+      "tools": [
+        {
+          "name": "add_task",
+          "args": {
+            "title": "Inspect the pump"
+          },
+          "result": "task 7"
+        }
+      ],
+      "reply": "I have added the task to inspect the pump. The task ID is 7.",
+      "agent_ms": 1236.6,
+      "piper": {
+        "latency_ms": 164.0,
+        "device": "cpu",
+        "voice": "data/voices/en_US-lessac-medium.onnx",
+        "path": "data/captures-v2/out-task.wav",
+        "bytes": 178732,
+        "sample_rate": 22050,
+        "channels": 1,
+        "sample_width": 2,
+        "frames": 89344,
+        "duration_s": 4.052,
+        "silent": false
+      },
+      "output": {
+        "path": "data/captures-v2/out-task.wav",
+        "bytes": 178732,
+        "sample_rate": 22050,
+        "channels": 1,
+        "sample_width": 2,
+        "frames": 89344,
+        "duration_s": 4.052,
+        "silent": false,
+        "playable": true
+      },
+      "synth_error": null,
+      "success": true
+    },
+    {
+      "name": "error",
+      "prompt": "Complete task 99999.",
+      "transcript": "Complete task 99999.",
+      "whisper_ms": 286.4,
+      "tools": [
+        {
+          "name": "complete_task",
+          "args": {
+            "task_id": 99999
+          },
+          "result": "no such task"
+        }
+      ],
+      "reply": "It seems there is no task with the ID 99999. Please check the task ID and try again.",
+      "agent_ms": 1471.2,
+      "piper": {
+        "latency_ms": 263.3,
+        "device": "cpu",
+        "voice": "data/voices/en_US-lessac-medium.onnx",
+        "path": "data/captures-v2/out-error.wav",
+        "bytes": 308780,
+        "sample_rate": 22050,
+        "channels": 1,
+        "sample_width": 2,
+        "frames": 154368,
+        "duration_s": 7.001,
+        "silent": false
+      },
+      "output": {
+        "path": "data/captures-v2/out-error.wav",
+        "bytes": 308780,
+        "sample_rate": 22050,
+        "channels": 1,
+        "sample_width": 2,
+        "frames": 154368,
+        "duration_s": 7.001,
+        "silent": false,
+        "playable": true
+      },
+      "synth_error": null,
+      "success": true
+    }
+  ],
+  "note": "Input wav files were synthesized with Piper, then transcribed. They are audio files, not typed text. Microphone clips are separate and are not counted as these turns.",
+  "date": "2026-12-06T00:38:43.012925+00:00",
+  "base_commit": "4849424fd0cd0fcb392d34709b6cb378bed979fb"
+}

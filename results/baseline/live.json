@@ -1,0 +1,70 @@
+[
+  {
+    "reply": "The result of (2+3)*4 is 20.",
+    "tools": [
+      {
+        "name": "calculate",
+        "args": {
+          "expression": "(2+3)*4"
+        },
+        "result": "20"
+      }
+    ],
+    "citations": [],
+    "latency_ms": 1381.0,
+    "question": "What is (2+3)*4?"
+  },
+  {
+    "reply": "The torque limit of pump P-7 is 42 Nm. You should stop the pump if the torque exceeds this value. Also, remember that hearing protection is required in the pump room as the noise level can reach up to 85 dB.",
+    "tools": [
+      {
+        "name": "search_docs",
+        "args": {
+          "query": "torque limit of pump P-7"
+        },
+        "result": "[pump-p7] The torque limit of pump P-7 is 42 Nm. Stop the pump above that torque.\n[ppe] Hearing protection is required inside the pump room. The posted limit is 85 dB."
+      }
+    ],
+    "citations": [
+      "[pump-p7] The torque limit of pump P-7 is 42 Nm. Stop the pump above that torque.\n[ppe] Hearing protection is required inside the pump room. The posted limit is 85 dB."
+    ],
+    "latency_ms": 1950.3,
+    "question": "What is the torque limit of pump P-7?"
+  },
+  {
+    "reply": "Here is your task list:\n\n1. Inspect the pump (open)\n\nYou can mark this task as done when you finish it.",
+    "tools": [
+      {
+        "name": "add_task",
+        "args": {
+          "title": "Inspect the pump"
+        },
+        "result": "task 1"
+      },
+      {
+        "name": "list_tasks",
+        "args": {},
+        "result": "1. Inspect the pump (open)"
+      }
+    ],
+    "citations": [],
+    "latency_ms": 1727.2,
+    "question": "Add a task to inspect the pump and then list the tasks."
+  },
+  {
+    "reply": "I have set a 5-second timer named \"tea\".",
+    "tools": [
+      {
+        "name": "set_timer",
+        "args": {
+          "label": "tea",
+          "seconds": 5
+        },
+        "result": "timer 1 for 5s (tea)"
+      }
+    ],
+    "citations": [],
+    "latency_ms": 1146.8,
+    "question": "Set a 5 second timer named tea."
+  }
+]

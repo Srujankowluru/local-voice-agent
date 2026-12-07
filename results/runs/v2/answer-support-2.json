@@ -1,0 +1,334 @@
+{
+  "factual_questions": 23,
+  "supported": 17,
+  "note": "Supported means the expected phrase is in the reply and in the retrieved tool text. This is not retrieval recall.",
+  "rows": [
+    {
+      "question": "What is the torque limit of pump P-7?",
+      "expected_fact": "42 Nm",
+      "expected_doc": "pump-p7",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "The torque limit of pump P-7 is 42 Nm. This value is also the setting for the torque wrench TW-1 used on the coupling bolts of pump P-7.",
+      "fact_in_reply": true,
+      "fact_in_tool_result": true,
+      "supported": true,
+      "seconds": 2.382,
+      "agent_latency_ms": 2381.1
+    },
+    {
+      "question": "How many litres does tank T-9 hold?",
+      "expected_fact": "1200",
+      "expected_doc": "tank-t9",
+      "tools": [],
+      "reply": "The technical notes do not contain information about the capacity of tank T-9. Could you provide more details or check the physical documentation?",
+      "fact_in_reply": false,
+      "fact_in_tool_result": false,
+      "supported": false,
+      "seconds": 0.936,
+      "agent_latency_ms": 935.2
+    },
+    {
+      "question": "What is the full-load current of motor M-1?",
+      "expected_fact": "27 A",
+      "expected_doc": "motor-m1",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "The full-load current of motor M-1 is 27 A.",
+      "fact_in_reply": true,
+      "fact_in_tool_result": true,
+      "supported": true,
+      "seconds": 1.814,
+      "agent_latency_ms": 1813.6
+    },
+    {
+      "question": "What is the certificate number for gauge G-5?",
+      "expected_fact": "CAL-4481",
+      "expected_doc": "gauge-g5",
+      "tools": [],
+      "reply": "The technical notes do not contain information about certificate numbers for gauges. Please check the relevant documentation or system for this information.",
+      "fact_in_reply": false,
+      "fact_in_tool_result": false,
+      "supported": false,
+      "seconds": 0.972,
+      "agent_latency_ms": 971.1
+    },
+    {
+      "question": "How often is bearing B-8 greased?",
+      "expected_fact": "30 days",
+      "expected_doc": "bearing-b8",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "Bearing B-8 is greased every 30 days with NLGI grade 2 grease.",
+      "fact_in_reply": true,
+      "fact_in_tool_result": true,
+      "supported": true,
+      "seconds": 1.728,
+      "agent_latency_ms": 1727.2
+    },
+    {
+      "question": "Which seal kit does pump P-3 use?",
+      "expected_fact": "SK-19",
+      "expected_doc": "pump-p3",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "Pump P-3 uses seal kit SK-19. The spare kit is stored in locker L2. The minimum stock for pump P-3 is two SK-19 seal kits.",
+      "fact_in_reply": true,
+      "fact_in_tool_result": true,
+      "supported": true,
+      "seconds": 2.098,
+      "agent_latency_ms": 2097.6
+    },
+    {
+      "question": "At what vibration does sensor S-12 alarm?",
+      "expected_fact": "4.5",
+      "expected_doc": "sensor-s12",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "The vibration sensor S-12 alarms at 4.5 mm/s on a centrifugal pump.",
+      "fact_in_reply": true,
+      "fact_in_tool_result": true,
+      "supported": true,
+      "seconds": 1.814,
+      "agent_latency_ms": 1813.6
+    },
+    {
+      "question": "What temperature warning does sensor S-2 use?",
+      "expected_fact": "95",
+      "expected_doc": "sensor-s2",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "The temperature warning for sensor S-2 is 95 degrees Celsius. This reading triggers an alarm that stops pump P-3.",
+      "fact_in_reply": true,
+      "fact_in_tool_result": true,
+      "supported": true,
+      "seconds": 1.851,
+      "agent_latency_ms": 1850.8
+    },
+    {
+      "question": "When is filter F-1 changed?",
+      "expected_fact": "500",
+      "expected_doc": "filter-f1",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "Filter F-1 is changed after 500 running hours or when the pressure drop reaches 0.8 bar. However, the response from the technical notes did not specify the exact timing for the change.",
+      "fact_in_reply": true,
+      "fact_in_tool_result": true,
+      "supported": true,
+      "seconds": 2.107,
+      "agent_latency_ms": 2106.8
+    },
+    {
+      "question": "When does relay R-2 trip?",
+      "expected_fact": "32 A",
+      "expected_doc": "relay-r2",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "Relay R-2 trips the feeder when the current stays above 32 A for 3 seconds. This information is from the document [relay-r2].",
+      "fact_in_reply": true,
+      "fact_in_tool_result": true,
+      "supported": true,
+      "seconds": 1.954,
+      "agent_latency_ms": 1952.8
+    },
+    {
+      "question": "What is the rating of breaker Q-1?",
+      "expected_fact": "63 A",
+      "expected_doc": "breaker-q1",
+      "tools": [],
+      "reply": "The technical notes do not contain information about the rating of breaker Q-1. Please check the physical documentation or contact the maintenance team for this specific information.",
+      "fact_in_reply": false,
+      "fact_in_tool_result": false,
+      "supported": false,
+      "seconds": 1.004,
+      "agent_latency_ms": 1003.1
+    },
+    {
+      "question": "What NPSH does pump P-7 require?",
+      "expected_fact": "3.2",
+      "expected_doc": "npsh",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "The NPSH required for pump P-7 at the duty point is 3.2 meters.",
+      "fact_in_reply": true,
+      "fact_in_tool_result": true,
+      "supported": true,
+      "seconds": 1.797,
+      "agent_latency_ms": 1796.5
+    },
+    {
+      "question": "What is the duty point of pump P-7?",
+      "expected_fact": "40 m3/h",
+      "expected_doc": "duty",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "The duty point of pump P-7 is 40 m\u00b3/h at 28 m head.",
+      "fact_in_reply": false,
+      "fact_in_tool_result": true,
+      "supported": false,
+      "seconds": 1.768,
+      "agent_latency_ms": 1767.3
+    },
+    {
+      "question": "What is the radial alignment limit for coupling C-2?",
+      "expected_fact": "0.05",
+      "expected_doc": "coupling-c2",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "The radial alignment limit for coupling C-2 is 0.05 mm. It is recommended to recheck it after a motor change.",
+      "fact_in_reply": true,
+      "fact_in_tool_result": true,
+      "supported": true,
+      "seconds": 1.943,
+      "agent_latency_ms": 1942.4
+    },
+    {
+      "question": "Which purchase order supplied pump P-7?",
+      "expected_fact": "PO-1788",
+      "expected_doc": "vendor",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "Pump P-7 was supplied under purchase order PO-1788.",
+      "fact_in_reply": true,
+      "fact_in_tool_result": true,
+      "supported": true,
+      "seconds": 1.677,
+      "agent_latency_ms": 1675.7
+    },
+    {
+      "question": "Which revision of PID-14 is current?",
+      "expected_fact": "PID-14",
+      "expected_doc": "drawing",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "The current revision of PID-14 is revision C. It replaced revision B on 2024-04-02. However, the notes do not contain information about the specific document version that is currently in use.",
+      "fact_in_reply": true,
+      "fact_in_tool_result": true,
+      "supported": true,
+      "seconds": 2.162,
+      "agent_latency_ms": 2161.3
+    },
+    {
+      "question": "How much oil does the gearbox hold?",
+      "expected_fact": "8 litres",
+      "expected_doc": "oil-46",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "The gearbox holds 8 liters of oil, which is ISO VG 46.",
+      "fact_in_reply": false,
+      "fact_in_tool_result": true,
+      "supported": false,
+      "seconds": 1.707,
+      "agent_latency_ms": 1706.2
+    },
+    {
+      "question": "What supply voltage does PLC rack 1 use?",
+      "expected_fact": "24 V",
+      "expected_doc": "plc-1",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "PLC rack 1 uses a 24 V DC supply.",
+      "fact_in_reply": true,
+      "fact_in_tool_result": true,
+      "supported": true,
+      "seconds": 1.662,
+      "agent_latency_ms": 1660.9
+    },
+    {
+      "question": "How long does the pump-room emergency lighting last?",
+      "expected_fact": "90 minutes",
+      "expected_doc": "light",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "The emergency lighting in the pump room lasts for 90 minutes.",
+      "fact_in_reply": true,
+      "fact_in_tool_result": true,
+      "supported": true,
+      "seconds": 1.665,
+      "agent_latency_ms": 1664.8
+    },
+    {
+      "question": "Which channel do the maintenance radios use?",
+      "expected_fact": "channel 3",
+      "expected_doc": "radio",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "The maintenance radios use channel 3.",
+      "fact_in_reply": true,
+      "fact_in_tool_result": true,
+      "supported": true,
+      "seconds": 1.518,
+      "agent_latency_ms": 1516.8
+    },
+    {
+      "question": "What time does the night shift start?",
+      "expected_fact": "22:00",
+      "expected_doc": "shift",
+      "tools": [],
+      "reply": "The technical notes do not contain information about the night shift start time. Could you provide more details or context?",
+      "fact_in_reply": false,
+      "fact_in_tool_result": false,
+      "supported": false,
+      "seconds": 0.866,
+      "agent_latency_ms": 865.5
+    },
+    {
+      "question": "Which RAL colour is used on repaired line A pipe?",
+      "expected_fact": "RAL 5015",
+      "expected_doc": "paint",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "The repaired pipe on line A is painted with RAL 5015.",
+      "fact_in_reply": true,
+      "fact_in_tool_result": true,
+      "supported": true,
+      "seconds": 1.706,
+      "agent_latency_ms": 1705.1
+    },
+    {
+      "question": "What equipment tag is assigned to pump P-7?",
+      "expected_fact": "U1-P-7",
+      "expected_doc": "tag",
+      "tools": [
+        "search_docs"
+      ],
+      "reply": "The equipment tag assigned to pump P-7 is U1-P-7.",
+      "fact_in_reply": true,
+      "fact_in_tool_result": true,
+      "supported": true,
+      "seconds": 1.735,
+      "agent_latency_ms": 1734.2
+    },
+    {
+      "question": "What is the canteen wifi password?",
+      "expected_fact": null,
+      "expected_doc": null,
+      "tools": [],
+      "reply": "The technical notes do not contain the canteen wifi password. Please check with the IT department for that information.",
+      "supported": false,
+      "abstained": true,
+      "seconds": 0.891,
+      "agent_latency_ms": 890.2
+    }
+  ],
+  "date": "2026-12-06T00:37:38.095276+00:00",
+  "base_commit": "4849424fd0cd0fcb392d34709b6cb378bed979fb"
+}

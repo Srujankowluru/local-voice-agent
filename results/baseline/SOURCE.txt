@@ -1,0 +1,7 @@
+commit 4849424fd0cd0fcb392d34709b6cb378bed979fb
+live.json sha256 1ba185244ca6981edc8de7627b0a6b194e97448d8c1130de1f1667f815da9cf7
+retrieval.json sha256 67b2f2b7ddd0ecf2d59f5a1f46d973ee9c61314a55edd391d0dd2f362357d33c
+copied 2026-12-05 byte-for-byte from results/live.json and results/retrieval.json
+live.json is four text turns, not voice
+retrieval.json is hit@3, not answer accuracy
+do not overwrite

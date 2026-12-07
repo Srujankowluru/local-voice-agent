@@ -1,0 +1,94 @@
+{
+  "source_note": {
+    "id": "tank-t9",
+    "text": "Tank T-9 holds 1200 litres. The low-level switch trips at 150 litres."
+  },
+  "indexed_document": "Tank T-9 holds 1200 litres. The low-level switch trips at 150 litres.",
+  "embedder": "sha256-bag-of-words; equipment codes such as T-9 are split and the single characters are dropped",
+  "question_tokens": [
+    "many",
+    "litres",
+    "tank",
+    "hold"
+  ],
+  "paraphrase_tokens": [
+    "capacity",
+    "tank"
+  ],
+  "equipment_codes": {
+    "question": [
+      "t-9"
+    ],
+    "paraphrase": [
+      "t-9"
+    ]
+  },
+  "hash_top2": {
+    "question": [
+      {
+        "id": "tank-t9",
+        "distance": 1.133974552154541,
+        "text": "Tank T-9 holds 1200 litres. The low-level switch trips at 150 litres."
+      },
+      {
+        "id": "start-seq",
+        "distance": 1.465477466583252,
+        "text": "Start sequence: open valve V-4, confirm tank T-9 is above 150 litres, then start pump P-7."
+      }
+    ],
+    "paraphrase": [
+      {
+        "id": "gas",
+        "distance": 1.5735986232757568,
+        "text": "The area around tank T-9 is not a confined space. The pit beside it is."
+      },
+      {
+        "id": "estop",
+        "distance": 1.5917515754699707,
+        "text": "The emergency stop cuts power to motor M-1 and motor M-2. It does not vent tank T-9."
+      }
+    ]
+  },
+  "tool_text": {
+    "question": "[tank-t9] Tank T-9 holds 1200 litres. The low-level switch trips at 150 litres.\n[start-seq] Start sequence: open valve V-4, confirm tank T-9 is above 150 litres, then start pump P-7.\n[estop] The emergency stop cuts power to motor M-1 and motor M-2. It does not vent tank T-9.\n[gas] The area around tank T-9 is not a confined space. The pit beside it is.",
+    "paraphrase": "[gas] The area around tank T-9 is not a confined space. The pit beside it is.\n[estop] The emergency stop cuts power to motor M-1 and motor M-2. It does not vent tank T-9.\n[tank-t9] Tank T-9 holds 1200 litres. The low-level switch trips at 150 litres.\n[start-seq] Start sequence: open valve V-4, confirm tank T-9 is above 150 litres, then start pump P-7."
+  },
+  "system_prompt": "You are a local assistant. Use a tool when the user asks for a calculation, a timer, a task, a message, the weather, or a fact from the technical notes. When you use search_docs, cite the document id in the reply. If no tool is needed, answer directly.",
+  "turns": [
+    {
+      "question": "How many litres does tank T-9 hold?",
+      "tools": [
+        {
+          "name": "search_docs",
+          "args": {
+            "query": "tank T-9 capacity"
+          },
+          "result": "[gas] The area around tank T-9 is not a confined space. The pit beside it is.\n[tank-t9] Tank T-9 holds 1200 litres. The low-level switch trips at 150 litres.\n[estop] The emergency stop cuts power to motor M-1 and motor M-2. It does not vent tank T-9.\n[start-seq] Start sequence: open valve V-4, confirm tank T-9 is above 150 litres, then start pump P-7."
+        }
+      ],
+      "reply": "Tank T-9 holds 1200 litres.",
+      "latency_ms": 4276.1,
+      "fact_in_tool_result": true,
+      "fact_in_reply": true
+    },
+    {
+      "question": "capacity of tank T-9",
+      "tools": [
+        {
+          "name": "search_docs",
+          "args": {
+            "query": "capacity of tank T-9"
+          },
+          "result": "[gas] The area around tank T-9 is not a confined space. The pit beside it is.\n[estop] The emergency stop cuts power to motor M-1 and motor M-2. It does not vent tank T-9.\n[tank-t9] Tank T-9 holds 1200 litres. The low-level switch trips at 150 litres.\n[start-seq] Start sequence: open valve V-4, confirm tank T-9 is above 150 litres, then start pump P-7."
+        }
+      ],
+      "reply": "The tank T-9 has a capacity of 1200 litres. The low-level switch trips at 150 litres.",
+      "latency_ms": 1586.2,
+      "fact_in_tool_result": true,
+      "fact_in_reply": true
+    }
+  ],
+  "note": "The agent has no special case for this fact. search_docs adds notes that contain the equipment code after the hash hits.",
+  "date": "2026-12-05T15:19:34.393249+00:00",
+  "base_commit": "4849424fd0cd0fcb392d34709b6cb378bed979fb"
+}

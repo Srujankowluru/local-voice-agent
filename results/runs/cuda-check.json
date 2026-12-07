@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "transcription": {
+    "text": "What is 2 plus 3 times 4?",
+    "latency_ms": 441.3,
+    "model": "medium",
+    "device": "cuda",
+    "compute_type": "float16",
+    "fallback_error": null,
+    "language": "en",
+    "audio": {
+      "path": "data/captures/in-calculation.wav",
+      "bytes": 87084,
+      "sample_rate": 22050,
+      "channels": 1,
+      "sample_width": 2,
+      "frames": 43520,
+      "duration_s": 1.974,
+      "silent": false
+    },
+    "runtime": {
+      "packages": [
+        {
+          "package": "nvidia-cublas-cu12",
+          "required": "12.9.3.13",
+          "installed": "12.9.3.13"
+        },
+        {
+          "package": "nvidia-cuda-nvrtc-cu12",
+          "required": "12.9.86",
+          "installed": "12.9.86"
+        },
+        {
+          "package": "nvidia-cudnn-cu12",
+          "required": "9.29.0.40",
+          "installed": "9.29.0.40"
+        }
+      ],
+      "missing": [],
+      "mismatch": [],
+      "ready": true
+    },
+    "decoder": "wave module resampled to 16 kHz mono float32; PyAV was not used"
+  },
+  "date": "2026-12-05T15:19:23.808403+00:00",
+  "base_commit": "4849424fd0cd0fcb392d34709b6cb378bed979fb"
+}

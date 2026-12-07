@@ -1,0 +1,19 @@
+[12/05/26 14:51:40] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+[12/05/26 14:51:42] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+[12/05/26 14:51:43] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+[12/05/26 14:51:45] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+[12/05/26 14:51:46] INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+[12/05/26 14:51:47] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+{"turns": 5, "success": [true, true, true, true, true], "device": "cuda"}

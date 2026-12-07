@@ -1,0 +1,109 @@
+{
+  "phrase": "How many litres does tank T-9 hold?",
+  "arecord": "**** List of CAPTURE Hardware Devices ****\ncard 0: sofsoundwire [sof-soundwire], device 1: Jack In (*) []\n  Subdevices: 1/1\n  Subdevice #0: subdevice #0\ncard 0: sofsoundwire [sof-soundwire], device 10: DMIC Raw (*) []\n  Subdevices: 1/1\n  Subdevice #0: subdevice #0\n",
+  "aplay": "**** List of PLAYBACK Hardware Devices ****\ncard 0: sofsoundwire [sof-soundwire], device 0: Jack Out (*) []\n  Subdevices: 1/1\n  Subdevice #0: subdevice #0\ncard 0: sofsoundwire [sof-soundwire], device 2: Speaker (*) []\n  Subdevices: 1/1\n  Subdevice #0: subdevice #0\ncard 0: sofsoundwire [sof-soundwire], device 5: HDMI1 (*) []\n  Subdevices: 1/1\n  Subdevice #0: subdevice #0\ncard 0: sofsoundwire [sof-soundwire], device 6: HDMI2 (*) []\n  Subdevices: 1/1\n  Subdevice #0: subdevice #0\ncard 0: sofsoundwire [sof-soundwire], device 7: HDMI3 (*) []\n  Subdevices: 1/1\n  Subdevice #0: subdevice #0\ncard 0: sofsoundwire [sof-soundwire], device 31: Deepbuffer Jack Out (*) []\n  Subdevices: 1/1\n  Subdevice #0: subdevice #0\n",
+  "speech_detected": true,
+  "success": false,
+  "phrase_audio": {
+    "latency_ms": 59.0,
+    "device": "cpu",
+    "voice": "data/voices/en_US-lessac-medium.onnx",
+    "path": "data/captures/mic-phrase.wav",
+    "bytes": 99884,
+    "sample_rate": 22050,
+    "channels": 1,
+    "sample_width": 2,
+    "frames": 49920,
+    "duration_s": 2.264,
+    "silent": false
+  },
+  "player": "pw-play",
+  "play_returncode": 0,
+  "play_error": "",
+  "record_returncode": 0,
+  "record_error": "Recording WAVE 'data/captures/mic-spoken.wav' : Signed 16 bit Little Endian, Rate 16000 Hz, Mono\n",
+  "recording": {
+    "path": "data/captures/mic-spoken.wav",
+    "bytes": 192044,
+    "sample_rate": 16000,
+    "channels": 1,
+    "sample_width": 2,
+    "frames": 96000,
+    "duration_s": 6.0,
+    "silent": false,
+    "rms": 260,
+    "peak_rms": 669.0,
+    "device": "plughw:0,10"
+  },
+  "transcription": {
+    "text": "How many leaders does tank TN-9 hold?",
+    "latency_ms": 535.1,
+    "model": "medium",
+    "device": "cuda",
+    "compute_type": "float16",
+    "fallback_error": null,
+    "language": "en",
+    "audio": {
+      "path": "data/captures/mic-spoken.wav",
+      "bytes": 192044,
+      "sample_rate": 16000,
+      "channels": 1,
+      "sample_width": 2,
+      "frames": 96000,
+      "duration_s": 6.0,
+      "silent": false
+    },
+    "runtime": {
+      "packages": [
+        {
+          "package": "nvidia-cublas-cu12",
+          "required": "12.9.3.13",
+          "installed": "12.9.3.13"
+        },
+        {
+          "package": "nvidia-cuda-nvrtc-cu12",
+          "required": "12.9.86",
+          "installed": "12.9.86"
+        },
+        {
+          "package": "nvidia-cudnn-cu12",
+          "required": "9.29.0.40",
+          "installed": "9.29.0.40"
+        }
+      ],
+      "missing": [],
+      "mismatch": [],
+      "ready": true
+    },
+    "decoder": "wave module resampled to 16 kHz mono float32; PyAV was not used"
+  },
+  "tools": [
+    {
+      "name": "search_docs",
+      "args": {
+        "query": "tank TN-9 leaders count"
+      },
+      "result": "[filter-f1] Filter F-1 is changed after 500 running hours or when the pressure drop reaches 0.8 bar.\n[gas] The area around tank T-9 is not a confined space. The pit beside it is."
+    }
+  ],
+  "reply": "I couldn't find specific information about the number of leaders tank TN-9 holds in the technical notes. The response I received was related to filter and gas information. Could you provide more context or check the technical documentation for this specific detail?",
+  "agent_ms": 2307.2,
+  "piper": {
+    "latency_ms": 298.6,
+    "device": "cpu",
+    "voice": "data/voices/en_US-lessac-medium.onnx",
+    "path": "data/captures/mic-spoken-reply.wav",
+    "bytes": 635436,
+    "sample_rate": 22050,
+    "channels": 1,
+    "sample_width": 2,
+    "frames": 317696,
+    "duration_s": 14.408,
+    "silent": false
+  },
+  "date": "2026-12-05T15:19:46.259195+00:00",
+  "base_commit": "4849424fd0cd0fcb392d34709b6cb378bed979fb",
+  "transcript_matches_phrase": false,
+  "pipeline_completed": true,
+  "reason": "the microphone captured speech, but the transcript does not match the spoken phrase"
+}

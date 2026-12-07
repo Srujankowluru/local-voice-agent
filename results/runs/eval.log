@@ -1,0 +1,61 @@
+[12/05/26 14:45:07] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+                    WARNING  Tool 'not_a_tool' not listed, no      server.py:494
+                             validation will be performed                       
+[12/05/26 14:45:15] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+[12/05/26 14:45:17] INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+[12/05/26 14:45:19] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+[12/05/26 14:45:20] INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+[12/05/26 14:45:22] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+[12/05/26 14:45:23] INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+[12/05/26 14:45:25] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+[12/05/26 14:45:27] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+[12/05/26 14:45:28] INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+[12/05/26 14:45:29] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+[12/05/26 14:45:30] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+[12/05/26 14:45:32] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+[12/05/26 14:45:34] INFO     Processing request of type            server.py:733
+                             ListToolsRequest                                   
+                    INFO     Processing request of type            server.py:733
+                             CallToolRequest                                    
+{
+  "date": "2026-12-05T13:45:06.996193+00:00",
+  "base_commit": "4849424fd0cd0fcb392d34709b6cb378bed979fb",
+  "code": "uncommitted phase 4 changes on top of that commit",
+  "cwd": ".",
+  "retrieval": false,
+  "weather": false,
+  "mcp": false,
+  "voice": false,
+  "answers": false,
+  "text": false,
+  "api": false
+}

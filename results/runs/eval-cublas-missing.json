@@ -1,0 +1,581 @@
+{
+  "date": "2026-12-05T13:45:06.996193+00:00",
+  "base_commit": "4849424fd0cd0fcb392d34709b6cb378bed979fb",
+  "code": "uncommitted phase 4 changes on top of that commit",
+  "cwd": ".",
+  "retrieval": {
+    "embedding": "sha256-bag-of-words",
+    "preprocessing": "lowercase tokens, drop stopwords and one-character tokens, L2-normalized 384-d hash",
+    "corpus_documents": 48,
+    "chunking": "one note is one document",
+    "queries": 20,
+    "recall_at_1": 0.85,
+    "recall_at_3": 1.0,
+    "recall_at_5": 1.0,
+    "metric": "the labelled note id is inside the top k. This is not answer accuracy.",
+    "failures": [],
+    "rows": [
+      {
+        "question": "What is the torque limit of pump P-7?",
+        "wanted": "pump-p7",
+        "hits": [
+          "pump-p7",
+          "ppe",
+          "torque-wrench",
+          "npsh",
+          "alarm-temp"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "Which seal kit does pump P-3 use?",
+        "wanted": "pump-p3",
+        "hits": [
+          "pump-p3",
+          "spare-seal",
+          "torque-wrench",
+          "tag",
+          "pump-p7"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "Which way does valve V-4 turn to open?",
+        "wanted": "valve-v4",
+        "hits": [
+          "valve-v4",
+          "start-seq",
+          "relay-r2",
+          "shift",
+          "pit"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "At what vibration does sensor S-12 alarm?",
+        "wanted": "sensor-s12",
+        "hits": [
+          "alarm-vib",
+          "sensor-s12",
+          "alarm-temp",
+          "sensor-s2",
+          "permit"
+        ],
+        "rank": 2
+      },
+      {
+        "question": "What temperature warning does sensor S-2 use?",
+        "wanted": "sensor-s2",
+        "hits": [
+          "sensor-s2",
+          "alarm-temp",
+          "sensor-s12",
+          "gasket",
+          "tag"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How often is bearing B-8 greased?",
+        "wanted": "bearing-b8",
+        "hits": [
+          "bearing-b8",
+          "torque-wrench",
+          "pump-p7",
+          "start-seq",
+          "revision"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "When is filter F-1 changed?",
+        "wanted": "filter-f1",
+        "hits": [
+          "filter-f1",
+          "npsh",
+          "duty",
+          "ppe",
+          "paint"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "What is the full-load current of motor M-1?",
+        "wanted": "motor-m1",
+        "hits": [
+          "motor-m1",
+          "estop",
+          "motor-m2",
+          "winter",
+          "spare-motor"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "How many litres does tank T-9 hold?",
+        "wanted": "tank-t9",
+        "hits": [
+          "tank-t9",
+          "start-seq",
+          "relay-r2",
+          "oil-46",
+          "gas"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "What is the certificate number for gauge G-5?",
+        "wanted": "gauge-g5",
+        "hits": [
+          "gauge-g5",
+          "bearing-b8",
+          "tag",
+          "start-seq",
+          "permit"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "When does relay R-2 trip?",
+        "wanted": "relay-r2",
+        "hits": [
+          "relay-r2",
+          "pump-p3",
+          "pipe-b",
+          "spare-seal",
+          "paint"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "What is the rating of breaker Q-1?",
+        "wanted": "breaker-q1",
+        "hits": [
+          "lockout",
+          "breaker-q1",
+          "permit",
+          "pipe-b",
+          "shift"
+        ],
+        "rank": 2
+      },
+      {
+        "question": "What NPSH does pump P-7 require?",
+        "wanted": "npsh",
+        "hits": [
+          "npsh",
+          "pump-p7",
+          "vendor",
+          "alarm-temp",
+          "lockout"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "What is the duty point of pump P-7?",
+        "wanted": "duty",
+        "hits": [
+          "npsh",
+          "duty",
+          "pump-p7",
+          "vendor",
+          "alarm-temp"
+        ],
+        "rank": 2
+      },
+      {
+        "question": "When do you confirm tank T-9 is above 150 litres?",
+        "wanted": "start-seq",
+        "hits": [
+          "start-seq",
+          "tank-t9",
+          "relay-r2",
+          "gasket",
+          "gas"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "Where is hasp H-6 used?",
+        "wanted": "lockout",
+        "hits": [
+          "lockout",
+          "oil-32",
+          "pipe-b",
+          "impeller",
+          "light"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "What is the radial alignment limit for coupling C-2?",
+        "wanted": "coupling-c2",
+        "hits": [
+          "coupling-c2",
+          "bolt-spec",
+          "ppe",
+          "torque-wrench",
+          "logbook"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "Which revision of PID-14 is current?",
+        "wanted": "drawing",
+        "hits": [
+          "drawing",
+          "revision",
+          "motor-m1",
+          "relay-r2",
+          "gauge-g5"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "Which purchase order supplied pump P-7?",
+        "wanted": "vendor",
+        "hits": [
+          "vendor",
+          "spare-seal",
+          "pump-p7",
+          "npsh",
+          "alarm-temp"
+        ],
+        "rank": 1
+      },
+      {
+        "question": "When is trace heating on line B enabled?",
+        "wanted": "winter",
+        "hits": [
+          "winter",
+          "motor-m2",
+          "estop",
+          "permit",
+          "drawing"
+        ],
+        "rank": 1
+      }
+    ]
+  },
+  "weather": {
+    "reply": "Berlin: -1.0 C",
+    "service": "open-meteo"
+  },
+  "mcp": {
+    "tools": [
+      "add_task",
+      "calculate",
+      "complete_task",
+      "list_messages",
+      "list_tasks",
+      "list_timers",
+      "search_docs",
+      "send_message",
+      "set_timer",
+      "weather"
+    ],
+    "calculate_6*7": "42",
+    "missing_argument_is_error": true,
+    "unknown_tool_error": "meta=None content=[TextContent(type='text', text='Unknown tool: not_a_tool', annotations=None, meta=None)] structuredContent=None isError=True"
+  },
+  "voice": {
+    "microphone": [
+      {
+        "device": "plughw:0,10",
+        "latency_ms": 2125.1,
+        "rms": 72,
+        "path": "data/captures/mic-plughw-0,10.wav",
+        "bytes": 64044,
+        "sample_rate": 16000,
+        "channels": 1,
+        "sample_width": 2,
+        "frames": 32000,
+        "duration_s": 2.0,
+        "silent": false,
+        "speech_detected": false
+      },
+      {
+        "device": "plughw:0,1",
+        "latency_ms": 2048.8,
+        "rms": 0,
+        "path": "data/captures/mic-plughw-0,1.wav",
+        "bytes": 64044,
+        "sample_rate": 16000,
+        "channels": 1,
+        "sample_width": 2,
+        "frames": 32000,
+        "duration_s": 2.0,
+        "silent": true,
+        "speech_detected": false
+      }
+    ],
+    "whisper": {
+      "model": "medium",
+      "device": null,
+      "compute_type": null,
+      "fallback_error": null,
+      "process": "subprocess"
+    },
+    "silence": {
+      "error": "Library libcublas.so.12 is not found or cannot be loaded",
+      "transcript": null
+    },
+    "turns": [
+      {
+        "name": "conversation",
+        "success": false,
+        "error": "Library libcublas.so.12 is not found or cannot be loaded",
+        "transcript": {
+          "name": "conversation",
+          "prompt": "Hello. What can you help me with?",
+          "error": "Library libcublas.so.12 is not found or cannot be loaded",
+          "path": "data/captures/in-conversation.wav"
+        }
+      },
+      {
+        "name": "calculation",
+        "success": false,
+        "error": "Library libcublas.so.12 is not found or cannot be loaded",
+        "transcript": {
+          "name": "calculation",
+          "prompt": "What is (2 plus 3) times 4?",
+          "error": "Library libcublas.so.12 is not found or cannot be loaded",
+          "path": "data/captures/in-calculation.wav"
+        }
+      },
+      {
+        "name": "retrieval",
+        "success": false,
+        "error": "Library libcublas.so.12 is not found or cannot be loaded",
+        "transcript": {
+          "name": "retrieval",
+          "prompt": "What is the torque limit of pump P-7?",
+          "error": "Library libcublas.so.12 is not found or cannot be loaded",
+          "path": "data/captures/in-retrieval.wav"
+        }
+      },
+      {
+        "name": "task",
+        "success": false,
+        "error": "Library libcublas.so.12 is not found or cannot be loaded",
+        "transcript": {
+          "name": "task",
+          "prompt": "Add a task to inspect the pump.",
+          "error": "Library libcublas.so.12 is not found or cannot be loaded",
+          "path": "data/captures/in-task.wav"
+        }
+      }
+    ],
+    "note": "Input wav files were synthesized with Piper, then transcribed. They are audio files, not typed text. Microphone clips are separate and are not counted as these turns."
+  },
+  "answers": {
+    "sample_size": 5,
+    "supported": 4,
+    "note": "Five hand-checked facts. Not a corpus-wide answer-accuracy score.",
+    "rows": [
+      {
+        "question": "What is the torque limit of pump P-7?",
+        "expected_fact": "42 Nm",
+        "expected_doc": "pump-p7",
+        "tools": [
+          "search_docs"
+        ],
+        "reply": "The torque limit of pump P-7 is 42 Nm. You should stop the pump if the torque exceeds this value. Also, remember that hearing protection is required in the pump room as the noise level can reach up to 85 dB.",
+        "fact_in_reply": true,
+        "fact_in_tool_result": true,
+        "supported": true
+      },
+      {
+        "question": "How many litres does tank T-9 hold?",
+        "expected_fact": "1200",
+        "expected_doc": "tank-t9",
+        "tools": [
+          "search_docs"
+        ],
+        "reply": "The technical notes do not provide the specific capacity of tank T-9. However, they mention that the pit beside tank T-9 is a confined space and that the emergency stop does not affect tank T-9 directly. \n\nIf you need this information, we might need to consult a different document or source. Would you like to search for more technical notes? \n\nIf you have an estimate or a previous value, please provide it, and I can help you calculate the volume based on that.",
+        "fact_in_reply": false,
+        "fact_in_tool_result": false,
+        "supported": false
+      },
+      {
+        "question": "What is the full-load current of motor M-1?",
+        "expected_fact": "27 A",
+        "expected_doc": "motor-m1",
+        "tools": [
+          "search_docs"
+        ],
+        "reply": "The full-load current of motor M-1 is 27 A. This information is from the technical notes for motor M-1, which states that it is a 15 kW unit.",
+        "fact_in_reply": true,
+        "fact_in_tool_result": true,
+        "supported": true
+      },
+      {
+        "question": "What is the certificate number for gauge G-5?",
+        "expected_fact": "CAL-4481",
+        "expected_doc": "gauge-g5",
+        "tools": [
+          "search_docs"
+        ],
+        "reply": "The certificate number for gauge G-5 is CAL-4481. This certificate was issued after the last calibration of the gauge.",
+        "fact_in_reply": true,
+        "fact_in_tool_result": true,
+        "supported": true
+      },
+      {
+        "question": "How often is bearing B-8 greased?",
+        "expected_fact": "30 days",
+        "expected_doc": "bearing-b8",
+        "tools": [
+          "search_docs"
+        ],
+        "reply": "According to the technical documents, bearing B-8 is greased every 30 days using NLGI grade 2 grease.",
+        "fact_in_reply": true,
+        "fact_in_tool_result": true,
+        "supported": true
+      }
+    ]
+  },
+  "text": {
+    "turns": [
+      {
+        "reply": "The result of (2+3)*4 is 20.",
+        "tools": [
+          {
+            "name": "calculate",
+            "args": {
+              "expression": "(2+3)*4"
+            },
+            "result": "20"
+          }
+        ],
+        "citations": [],
+        "latency_ms": 1136.8,
+        "discovered": [
+          "calculate",
+          "add_task",
+          "list_tasks",
+          "complete_task",
+          "set_timer",
+          "list_timers",
+          "send_message",
+          "list_messages",
+          "weather",
+          "search_docs"
+        ],
+        "question": "What is (2+3)*4?"
+      },
+      {
+        "reply": "The torque limit of pump P-7 is 42 Nm. You should stop the pump if the torque exceeds this value. Also, remember that hearing protection is required in the pump room as the noise level can reach up to 85 dB.",
+        "tools": [
+          {
+            "name": "search_docs",
+            "args": {
+              "query": "torque limit of pump P-7"
+            },
+            "result": "[pump-p7] The torque limit of pump P-7 is 42 Nm. Stop the pump above that torque.\n[ppe] Hearing protection is required inside the pump room. The posted limit is 85 dB."
+          }
+        ],
+        "citations": [
+          "[pump-p7] The torque limit of pump P-7 is 42 Nm. Stop the pump above that torque.\n[ppe] Hearing protection is required inside the pump room. The posted limit is 85 dB."
+        ],
+        "latency_ms": 1951.2,
+        "discovered": [
+          "calculate",
+          "add_task",
+          "list_tasks",
+          "complete_task",
+          "set_timer",
+          "list_timers",
+          "send_message",
+          "list_messages",
+          "weather",
+          "search_docs"
+        ],
+        "question": "What is the torque limit of pump P-7?"
+      },
+      {
+        "reply": "The task to inspect the pump has been added. Here is the list of tasks:\n\n1. Inspect the pump\n2. Inspect the pump\n3. Inspect the pump",
+        "tools": [
+          {
+            "name": "add_task",
+            "args": {
+              "title": "Inspect the pump"
+            },
+            "result": "task 3"
+          },
+          {
+            "name": "list_tasks",
+            "args": {},
+            "result": "1. Inspect the pump (open)\n2. Inspect the pump (open)\n3. Inspect the pump (open)"
+          }
+        ],
+        "citations": [],
+        "latency_ms": 1843.8,
+        "discovered": [
+          "calculate",
+          "add_task",
+          "list_tasks",
+          "complete_task",
+          "set_timer",
+          "list_timers",
+          "send_message",
+          "list_messages",
+          "weather",
+          "search_docs"
+        ],
+        "question": "Add a task to inspect the pump and then list the tasks."
+      },
+      {
+        "reply": "I have set a 5-second timer named \"tea\".",
+        "tools": [
+          {
+            "name": "set_timer",
+            "args": {
+              "label": "tea",
+              "seconds": 5
+            },
+            "result": "timer 3 for 5s (tea)"
+          }
+        ],
+        "citations": [],
+        "latency_ms": 1175.4,
+        "discovered": [
+          "calculate",
+          "add_task",
+          "list_tasks",
+          "complete_task",
+          "set_timer",
+          "list_timers",
+          "send_message",
+          "list_messages",
+          "weather",
+          "search_docs"
+        ],
+        "question": "Set a 5 second timer named tea."
+      }
+    ],
+    "kind": "text",
+    "not_voice": true
+  },
+  "api": {
+    "health_status": 200,
+    "health": {
+      "api": "up",
+      "piper_voice_file": true,
+      "ollama_qwen_listed": true,
+      "whisper_loaded": false,
+      "ready_for_voice": true
+    },
+    "unsupported_audio_status": 415,
+    "empty_audio_status": 400,
+    "voice_wav": {
+      "status": 500,
+      "transcript": null,
+      "bytes": 69,
+      "content_type": "application/json",
+      "whisper_ms": null,
+      "piper_ms": null,
+      "detail": "{\"detail\":\"Library libcublas.so.12 is not found or cannot be loaded\"}"
+    }
+  }
+}

@@ -1,0 +1,3588 @@
+{
+  "dense_model": {
+    "available": true,
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "backend": "fastembed-onnx-cpu"
+  },
+  "original_20": {
+    "hash": {
+      "recall_at_1": 0.85,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0
+    },
+    "lexical": {
+      "recall_at_1": 0.9,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0
+    },
+    "dense": {
+      "recall_at_1": 0.85,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0
+    },
+    "hybrid": {
+      "recall_at_1": 0.8,
+      "recall_at_3": 0.85,
+      "recall_at_5": 0.95
+    }
+  },
+  "reviewed_25": {
+    "hash": {
+      "recall_at_1": 0.88,
+      "recall_at_3": 0.96,
+      "recall_at_5": 0.96
+    },
+    "lexical": {
+      "recall_at_1": 0.92,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0
+    },
+    "dense": {
+      "recall_at_1": 0.96,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0
+    },
+    "hybrid": {
+      "recall_at_1": 0.68,
+      "recall_at_3": 0.92,
+      "recall_at_5": 0.96
+    }
+  },
+  "original_rows": {
+    "hash": {
+      "recall_at_1": 0.85,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "rows": [
+        {
+          "question": "What is the torque limit of pump P-7?",
+          "wanted": "pump-p7",
+          "hits": [
+            "pump-p7",
+            "ppe",
+            "torque-wrench",
+            "npsh",
+            "alarm-temp",
+            "valve-v4",
+            "lockout",
+            "duty",
+            "start-seq",
+            "stop-seq",
+            "tag",
+            "vendor"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "Which seal kit does pump P-3 use?",
+          "wanted": "pump-p3",
+          "hits": [
+            "pump-p3",
+            "spare-seal",
+            "torque-wrench",
+            "tag",
+            "pump-p7",
+            "sensor-s2",
+            "impeller",
+            "alarm-temp"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "Which way does valve V-4 turn to open?",
+          "wanted": "valve-v4",
+          "hits": [
+            "valve-v4",
+            "start-seq",
+            "relay-r2",
+            "shift",
+            "pit",
+            "stop-seq"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "At what vibration does sensor S-12 alarm?",
+          "wanted": "sensor-s12",
+          "hits": [
+            "alarm-vib",
+            "sensor-s12",
+            "alarm-temp",
+            "sensor-s2",
+            "permit"
+          ],
+          "rank": 2,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "What temperature warning does sensor S-2 use?",
+          "wanted": "sensor-s2",
+          "hits": [
+            "sensor-s2",
+            "alarm-temp",
+            "sensor-s12",
+            "gasket",
+            "tag"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "How often is bearing B-8 greased?",
+          "wanted": "bearing-b8",
+          "hits": [
+            "bearing-b8",
+            "torque-wrench",
+            "pump-p3",
+            "start-seq",
+            "bolt-spec"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "When is filter F-1 changed?",
+          "wanted": "filter-f1",
+          "hits": [
+            "filter-f1",
+            "npsh",
+            "duty",
+            "tank-t9",
+            "pipe-b"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "What is the full-load current of motor M-1?",
+          "wanted": "motor-m1",
+          "hits": [
+            "motor-m1",
+            "estop",
+            "motor-m2",
+            "winter",
+            "spare-motor"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "How many litres does tank T-9 hold?",
+          "wanted": "tank-t9",
+          "hits": [
+            "tank-t9",
+            "start-seq",
+            "relay-r2",
+            "oil-46",
+            "gas",
+            "estop"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "What is the certificate number for gauge G-5?",
+          "wanted": "gauge-g5",
+          "hits": [
+            "gauge-g5",
+            "bearing-b8",
+            "tag",
+            "pump-p3",
+            "spare-motor"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "When does relay R-2 trip?",
+          "wanted": "relay-r2",
+          "hits": [
+            "relay-r2",
+            "lockout",
+            "impeller",
+            "duty",
+            "bolt-spec",
+            "plc-1"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "What is the rating of breaker Q-1?",
+          "wanted": "breaker-q1",
+          "hits": [
+            "lockout",
+            "breaker-q1",
+            "permit",
+            "impeller",
+            "duty"
+          ],
+          "rank": 2,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "What NPSH does pump P-7 require?",
+          "wanted": "npsh",
+          "hits": [
+            "npsh",
+            "pump-p7",
+            "vendor",
+            "alarm-temp",
+            "duty",
+            "valve-v4",
+            "lockout",
+            "start-seq",
+            "stop-seq",
+            "torque-wrench",
+            "tag"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "What is the duty point of pump P-7?",
+          "wanted": "duty",
+          "hits": [
+            "npsh",
+            "duty",
+            "pump-p7",
+            "vendor",
+            "alarm-temp",
+            "valve-v4",
+            "lockout",
+            "start-seq",
+            "stop-seq",
+            "torque-wrench",
+            "tag"
+          ],
+          "rank": 2,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "When do you confirm tank T-9 is above 150 litres?",
+          "wanted": "start-seq",
+          "hits": [
+            "start-seq",
+            "tank-t9",
+            "relay-r2",
+            "gasket",
+            "gas",
+            "estop"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "Where is hasp H-6 used?",
+          "wanted": "lockout",
+          "hits": [
+            "lockout",
+            "oil-32",
+            "pipe-b",
+            "ppe",
+            "shift"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "What is the radial alignment limit for coupling C-2?",
+          "wanted": "coupling-c2",
+          "hits": [
+            "coupling-c2",
+            "bolt-spec",
+            "ppe",
+            "torque-wrench",
+            "logbook"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "Which revision of PID-14 is current?",
+          "wanted": "drawing",
+          "hits": [
+            "drawing",
+            "revision",
+            "motor-m1",
+            "relay-r2",
+            "gauge-g5"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "Which purchase order supplied pump P-7?",
+          "wanted": "vendor",
+          "hits": [
+            "vendor",
+            "spare-seal",
+            "pump-p7",
+            "npsh",
+            "alarm-temp",
+            "valve-v4",
+            "lockout",
+            "duty",
+            "start-seq",
+            "stop-seq",
+            "torque-wrench",
+            "tag"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "When is trace heating on line B enabled?",
+          "wanted": "winter",
+          "hits": [
+            "winter",
+            "motor-m2",
+            "estop",
+            "permit",
+            "drawing"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        }
+      ]
+    },
+    "lexical": {
+      "recall_at_1": 0.9,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "rows": [
+        {
+          "question": "What is the torque limit of pump P-7?",
+          "wanted": "pump-p7",
+          "hits": [
+            "pump-p7",
+            "torque-wrench",
+            "valve-v4",
+            "lockout",
+            "npsh"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "Which seal kit does pump P-3 use?",
+          "wanted": "pump-p3",
+          "hits": [
+            "pump-p3",
+            "spare-seal",
+            "sensor-s2",
+            "impeller",
+            "alarm-temp"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "Which way does valve V-4 turn to open?",
+          "wanted": "valve-v4",
+          "hits": [
+            "valve-v4",
+            "start-seq",
+            "stop-seq"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "At what vibration does sensor S-12 alarm?",
+          "wanted": "sensor-s12",
+          "hits": [
+            "alarm-vib",
+            "sensor-s12",
+            "alarm-temp",
+            "sensor-s2"
+          ],
+          "rank": 2,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "What temperature warning does sensor S-2 use?",
+          "wanted": "sensor-s2",
+          "hits": [
+            "sensor-s2",
+            "alarm-temp",
+            "sensor-s12",
+            "alarm-vib",
+            "tag"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "How often is bearing B-8 greased?",
+          "wanted": "bearing-b8",
+          "hits": [
+            "bearing-b8"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical"
+          ]
+        },
+        {
+          "question": "When is filter F-1 changed?",
+          "wanted": "filter-f1",
+          "hits": [
+            "filter-f1"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical"
+          ]
+        },
+        {
+          "question": "What is the full-load current of motor M-1?",
+          "wanted": "motor-m1",
+          "hits": [
+            "motor-m1",
+            "estop",
+            "spare-motor",
+            "motor-m2",
+            "relay-r2"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "How many litres does tank T-9 hold?",
+          "wanted": "tank-t9",
+          "hits": [
+            "tank-t9",
+            "start-seq",
+            "estop",
+            "gas",
+            "oil-46"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "What is the certificate number for gauge G-5?",
+          "wanted": "gauge-g5",
+          "hits": [
+            "gauge-g5",
+            "tag"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "When does relay R-2 trip?",
+          "wanted": "relay-r2",
+          "hits": [
+            "relay-r2",
+            "plc-1"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "What is the rating of breaker Q-1?",
+          "wanted": "breaker-q1",
+          "hits": [
+            "breaker-q1",
+            "lockout"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "What NPSH does pump P-7 require?",
+          "wanted": "npsh",
+          "hits": [
+            "npsh",
+            "pump-p7",
+            "valve-v4",
+            "lockout",
+            "duty"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "What is the duty point of pump P-7?",
+          "wanted": "duty",
+          "hits": [
+            "npsh",
+            "duty",
+            "pump-p7",
+            "valve-v4",
+            "lockout"
+          ],
+          "rank": 2,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "When do you confirm tank T-9 is above 150 litres?",
+          "wanted": "start-seq",
+          "hits": [
+            "start-seq",
+            "tank-t9",
+            "estop",
+            "gas",
+            "pump-p7"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "Where is hasp H-6 used?",
+          "wanted": "lockout",
+          "hits": [
+            "lockout",
+            "oil-32"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "What is the radial alignment limit for coupling C-2?",
+          "wanted": "coupling-c2",
+          "hits": [
+            "coupling-c2",
+            "bolt-spec",
+            "pump-p7",
+            "ppe",
+            "torque-wrench"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "Which revision of PID-14 is current?",
+          "wanted": "drawing",
+          "hits": [
+            "drawing",
+            "revision",
+            "motor-m1",
+            "relay-r2"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "Which purchase order supplied pump P-7?",
+          "wanted": "vendor",
+          "hits": [
+            "vendor",
+            "pump-p7",
+            "valve-v4",
+            "lockout",
+            "npsh"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "When is trace heating on line B enabled?",
+          "wanted": "winter",
+          "hits": [
+            "winter",
+            "sensor-s2",
+            "pipe-a",
+            "pipe-b",
+            "paint"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        }
+      ]
+    },
+    "dense": {
+      "recall_at_1": 0.85,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "rows": [
+        {
+          "question": "What is the torque limit of pump P-7?",
+          "wanted": "pump-p7",
+          "hits": [
+            "pump-p7",
+            "duty",
+            "torque-wrench",
+            "npsh",
+            "vendor"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "Which seal kit does pump P-3 use?",
+          "wanted": "pump-p3",
+          "hits": [
+            "pump-p3",
+            "spare-seal",
+            "sensor-s2",
+            "lockout",
+            "tag"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "Which way does valve V-4 turn to open?",
+          "wanted": "valve-v4",
+          "hits": [
+            "valve-v4",
+            "stop-seq",
+            "start-seq",
+            "pump-p7",
+            "filter-f1"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "At what vibration does sensor S-12 alarm?",
+          "wanted": "sensor-s12",
+          "hits": [
+            "alarm-vib",
+            "sensor-s12",
+            "sensor-s2",
+            "alarm-temp",
+            "breaker-q1"
+          ],
+          "rank": 2,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "What temperature warning does sensor S-2 use?",
+          "wanted": "sensor-s2",
+          "hits": [
+            "sensor-s2",
+            "alarm-temp",
+            "sensor-s12",
+            "alarm-vib",
+            "winter"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "How often is bearing B-8 greased?",
+          "wanted": "bearing-b8",
+          "hits": [
+            "bearing-b8",
+            "coupling-c2",
+            "pipe-a",
+            "winter",
+            "pump-p7"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "When is filter F-1 changed?",
+          "wanted": "filter-f1",
+          "hits": [
+            "filter-f1",
+            "revision",
+            "gauge-g5",
+            "tag",
+            "sensor-s2"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "What is the full-load current of motor M-1?",
+          "wanted": "motor-m1",
+          "hits": [
+            "motor-m1",
+            "estop",
+            "spare-motor",
+            "torque-wrench",
+            "duty"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "How many litres does tank T-9 hold?",
+          "wanted": "tank-t9",
+          "hits": [
+            "tank-t9",
+            "start-seq",
+            "oil-46",
+            "gas",
+            "estop"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "What is the certificate number for gauge G-5?",
+          "wanted": "gauge-g5",
+          "hits": [
+            "gauge-g5",
+            "breaker-q1",
+            "sensor-s2",
+            "tag",
+            "bolt-spec"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "When does relay R-2 trip?",
+          "wanted": "relay-r2",
+          "hits": [
+            "relay-r2",
+            "light",
+            "alarm-temp",
+            "estop",
+            "radio"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "What is the rating of breaker Q-1?",
+          "wanted": "breaker-q1",
+          "hits": [
+            "breaker-q1",
+            "lockout",
+            "motor-m1",
+            "estop",
+            "ppe"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "What NPSH does pump P-7 require?",
+          "wanted": "npsh",
+          "hits": [
+            "npsh",
+            "vendor",
+            "tag",
+            "pump-p3",
+            "spare-seal"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "What is the duty point of pump P-7?",
+          "wanted": "duty",
+          "hits": [
+            "duty",
+            "npsh",
+            "pump-p7",
+            "tag",
+            "vendor"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "When do you confirm tank T-9 is above 150 litres?",
+          "wanted": "start-seq",
+          "hits": [
+            "tank-t9",
+            "start-seq",
+            "gas",
+            "estop",
+            "oil-46"
+          ],
+          "rank": 2,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "Where is hasp H-6 used?",
+          "wanted": "lockout",
+          "hits": [
+            "lockout",
+            "oil-32",
+            "radio",
+            "oil-46",
+            "tag"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "What is the radial alignment limit for coupling C-2?",
+          "wanted": "coupling-c2",
+          "hits": [
+            "coupling-c2",
+            "bolt-spec",
+            "torque-wrench",
+            "sensor-s2",
+            "ppe"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "Which revision of PID-14 is current?",
+          "wanted": "drawing",
+          "hits": [
+            "revision",
+            "drawing",
+            "breaker-q1",
+            "motor-m1",
+            "tag"
+          ],
+          "rank": 2,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "Which purchase order supplied pump P-7?",
+          "wanted": "vendor",
+          "hits": [
+            "vendor",
+            "tag",
+            "spare-seal",
+            "duty",
+            "npsh"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "When is trace heating on line B enabled?",
+          "wanted": "winter",
+          "hits": [
+            "winter",
+            "permit",
+            "pipe-b",
+            "pipe-a",
+            "drawing"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "recall_at_1": 0.8,
+      "recall_at_3": 0.85,
+      "recall_at_5": 0.95,
+      "rows": [
+        {
+          "question": "What is the torque limit of pump P-7?",
+          "wanted": "pump-p7",
+          "hits": [
+            "pump-p7",
+            "valve-v4",
+            "lockout",
+            "npsh",
+            "duty"
+          ],
+          "rank": 1,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "Which seal kit does pump P-3 use?",
+          "wanted": "pump-p3",
+          "hits": [
+            "pump-p3",
+            "sensor-s2",
+            "impeller",
+            "alarm-temp",
+            "spare-seal"
+          ],
+          "rank": 1,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "Which way does valve V-4 turn to open?",
+          "wanted": "valve-v4",
+          "hits": [
+            "valve-v4",
+            "start-seq",
+            "stop-seq",
+            "sensor-s2",
+            "oil-32"
+          ],
+          "rank": 1,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "At what vibration does sensor S-12 alarm?",
+          "wanted": "sensor-s12",
+          "hits": [
+            "sensor-s12",
+            "alarm-vib",
+            "alarm-temp",
+            "sensor-s2",
+            "estop"
+          ],
+          "rank": 1,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "What temperature warning does sensor S-2 use?",
+          "wanted": "sensor-s2",
+          "hits": [
+            "sensor-s2",
+            "alarm-temp",
+            "sensor-s12",
+            "alarm-vib",
+            "gasket"
+          ],
+          "rank": 1,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "How often is bearing B-8 greased?",
+          "wanted": "bearing-b8",
+          "hits": [
+            "bearing-b8",
+            "torque-wrench",
+            "coupling-c2",
+            "pump-p3",
+            "pipe-a"
+          ],
+          "rank": 1,
+          "matches": [
+            "equipment-code",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "When is filter F-1 changed?",
+          "wanted": "filter-f1",
+          "hits": [
+            "filter-f1",
+            "radio",
+            "npsh",
+            "revision",
+            "duty"
+          ],
+          "rank": 1,
+          "matches": [
+            "equipment-code",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "What is the full-load current of motor M-1?",
+          "wanted": "motor-m1",
+          "hits": [
+            "motor-m1",
+            "estop",
+            "spare-motor",
+            "motor-m2",
+            "relay-r2"
+          ],
+          "rank": 1,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "How many litres does tank T-9 hold?",
+          "wanted": "tank-t9",
+          "hits": [
+            "tank-t9",
+            "estop",
+            "start-seq",
+            "gas",
+            "oil-46"
+          ],
+          "rank": 1,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "What is the certificate number for gauge G-5?",
+          "wanted": "gauge-g5",
+          "hits": [
+            "gauge-g5",
+            "tag",
+            "bolt-spec",
+            "spare-motor",
+            "bearing-b8"
+          ],
+          "rank": 1,
+          "matches": [
+            "equipment-code",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "When does relay R-2 trip?",
+          "wanted": "relay-r2",
+          "hits": [
+            "relay-r2",
+            "plc-1",
+            "radio",
+            "bearing-b8",
+            "light"
+          ],
+          "rank": 1,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "What is the rating of breaker Q-1?",
+          "wanted": "breaker-q1",
+          "hits": [
+            "breaker-q1",
+            "lockout",
+            "ppe",
+            "permit",
+            "motor-m1"
+          ],
+          "rank": 1,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "What NPSH does pump P-7 require?",
+          "wanted": "npsh",
+          "hits": [
+            "pump-p7",
+            "valve-v4",
+            "lockout",
+            "npsh",
+            "duty"
+          ],
+          "rank": 4,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "What is the duty point of pump P-7?",
+          "wanted": "duty",
+          "hits": [
+            "pump-p7",
+            "valve-v4",
+            "lockout",
+            "npsh",
+            "duty"
+          ],
+          "rank": 5,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "When do you confirm tank T-9 is above 150 litres?",
+          "wanted": "start-seq",
+          "hits": [
+            "tank-t9",
+            "estop",
+            "start-seq",
+            "gas",
+            "relay-r2"
+          ],
+          "rank": 3,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "Where is hasp H-6 used?",
+          "wanted": "lockout",
+          "hits": [
+            "lockout",
+            "oil-32",
+            "shift",
+            "bearing-b8",
+            "radio"
+          ],
+          "rank": 1,
+          "matches": [
+            "equipment-code",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "What is the radial alignment limit for coupling C-2?",
+          "wanted": "coupling-c2",
+          "hits": [
+            "coupling-c2",
+            "bolt-spec",
+            "ppe",
+            "torque-wrench",
+            "pump-p7"
+          ],
+          "rank": 1,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "Which revision of PID-14 is current?",
+          "wanted": "drawing",
+          "hits": [
+            "drawing",
+            "revision",
+            "motor-m1",
+            "relay-r2",
+            "gauge-g5"
+          ],
+          "rank": 1,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "Which purchase order supplied pump P-7?",
+          "wanted": "vendor",
+          "hits": [
+            "pump-p7",
+            "valve-v4",
+            "lockout",
+            "npsh",
+            "duty"
+          ],
+          "rank": null,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "When is trace heating on line B enabled?",
+          "wanted": "winter",
+          "hits": [
+            "winter",
+            "permit",
+            "pipe-b",
+            "drawing",
+            "pipe-a"
+          ],
+          "rank": 1,
+          "matches": [
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        }
+      ]
+    }
+  },
+  "reviewed_rows": {
+    "hash": {
+      "recall_at_1": 0.88,
+      "recall_at_3": 0.96,
+      "recall_at_5": 0.96,
+      "rows": [
+        {
+          "question": "Which way does motor M-2 rotate from the fan end?",
+          "wanted": "motor-m2",
+          "hits": [
+            "motor-m2",
+            "winter",
+            "estop",
+            "spare-motor",
+            "pit"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "What design pressure is line A rated for?",
+          "wanted": "pipe-a",
+          "hits": [
+            "pipe-a",
+            "permit",
+            "winter",
+            "pipe-b",
+            "gasket"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "How thick is the insulation on the condensate line?",
+          "wanted": "pipe-b",
+          "hits": [
+            "pipe-b",
+            "permit",
+            "drawing",
+            "winter",
+            "paint"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "What supply voltage does PLC rack 1 use?",
+          "wanted": "plc-1",
+          "hits": [
+            "plc-1",
+            "gasket",
+            "tag",
+            "tank-t9",
+            "stop-seq"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "How long before the operator screen times out?",
+          "wanted": "hmi-1",
+          "hits": [
+            "drawing",
+            "gauge-g5",
+            "hmi-1",
+            "oil-46",
+            "alarm-vib"
+          ],
+          "rank": 3,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "Does pressing the emergency stop vent tank T-9?",
+          "wanted": "estop",
+          "hits": [
+            "estop",
+            "stop-seq",
+            "light",
+            "gas",
+            "tank-t9",
+            "start-seq"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "What noise limit is posted for the pump room?",
+          "wanted": "ppe",
+          "hits": [
+            "ppe",
+            "pump-p7",
+            "light",
+            "npsh",
+            "vendor"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "Which oil grade goes in the small hydraulic power pack?",
+          "wanted": "oil-32",
+          "hits": [
+            "oil-32",
+            "oil-46",
+            "bolt-spec",
+            "radio",
+            "gasket"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "How much oil does the gearbox hold?",
+          "wanted": "oil-46",
+          "hits": [
+            "oil-46",
+            "motor-m2",
+            "sensor-s2",
+            "oil-32",
+            "tank-t9"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "What impeller clearance is set on pump P-3?",
+          "wanted": "impeller",
+          "hits": [
+            "impeller",
+            "torque-wrench",
+            "pump-p7",
+            "npsh",
+            "alarm-temp",
+            "pump-p3",
+            "sensor-s2",
+            "spare-seal"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "In the stop sequence, when is valve V-4 closed?",
+          "wanted": "stop-seq",
+          "hits": [
+            "stop-seq",
+            "start-seq",
+            "estop",
+            "valve-v4",
+            "pump-p7"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "Where is a latched vibration alarm acknowledged?",
+          "wanted": "alarm-vib",
+          "hits": [
+            "alarm-vib",
+            "gas",
+            "breaker-q1",
+            "logbook",
+            "coupling-c2"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "Where is spare motor SM-15 stored?",
+          "wanted": "spare-motor",
+          "hits": [
+            "spare-motor",
+            "motor-m1",
+            "hmi-1",
+            "estop",
+            "motor-m2"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "What torque is wrench TW-1 set to for the P-7 coupling bolts?",
+          "wanted": "torque-wrench",
+          "hits": [
+            "torque-wrench",
+            "bolt-spec",
+            "pump-p7",
+            "winter",
+            "spare-seal",
+            "valve-v4",
+            "lockout",
+            "npsh",
+            "duty",
+            "start-seq",
+            "stop-seq",
+            "tag",
+            "vendor"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "What size and grade are the C-2 coupling bolts?",
+          "wanted": "bolt-spec",
+          "hits": [
+            "bolt-spec",
+            "torque-wrench",
+            "bearing-b8",
+            "coupling-c2",
+            "start-seq"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "Which RAL colour is used on repaired line A pipe?",
+          "wanted": "paint",
+          "hits": [
+            "paint",
+            "permit",
+            "drawing",
+            "winter",
+            "pipe-b"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "What equipment tag is assigned to pump P-7?",
+          "wanted": "tag",
+          "hits": [
+            "tag",
+            "pump-p7",
+            "npsh",
+            "alarm-temp",
+            "vendor",
+            "valve-v4",
+            "lockout",
+            "duty",
+            "start-seq",
+            "stop-seq",
+            "torque-wrench"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "What time does the night shift start?",
+          "wanted": "shift",
+          "hits": [
+            "start-seq",
+            "bearing-b8",
+            "pipe-b",
+            "lockout",
+            "ppe"
+          ],
+          "rank": null,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "How long must the fire watch stay after hot work on line A?",
+          "wanted": "permit",
+          "hits": [
+            "permit",
+            "vendor",
+            "drawing",
+            "winter",
+            "pipe-b"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "Is the area around tank T-9 classed as a confined space?",
+          "wanted": "gas",
+          "hits": [
+            "gas",
+            "pump-p3",
+            "estop",
+            "breaker-q1",
+            "logbook",
+            "tank-t9",
+            "start-seq"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "equipment-code",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "What checks are required before entering the condensate pit?",
+          "wanted": "pit",
+          "hits": [
+            "pit",
+            "npsh",
+            "pipe-b",
+            "ppe",
+            "gas"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "How long does the pump-room emergency lighting last?",
+          "wanted": "light",
+          "hits": [
+            "light",
+            "pump-p7",
+            "npsh",
+            "vendor",
+            "drawing"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "Which channel do the maintenance radios use?",
+          "wanted": "radio",
+          "hits": [
+            "radio",
+            "gasket",
+            "tag",
+            "oil-32",
+            "bolt-spec"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "What gasket is fitted on line A flanges?",
+          "wanted": "gasket",
+          "hits": [
+            "gasket",
+            "permit",
+            "drawing",
+            "winter",
+            "pipe-b"
+          ],
+          "rank": 1,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        },
+        {
+          "question": "Where is logbook LB-3 kept?",
+          "wanted": "logbook",
+          "hits": [
+            "shift",
+            "logbook",
+            "bolt-spec",
+            "stop-seq",
+            "spare-motor"
+          ],
+          "rank": 2,
+          "matches": [
+            "hash",
+            "hash",
+            "hash",
+            "hash",
+            "hash"
+          ]
+        }
+      ]
+    },
+    "lexical": {
+      "recall_at_1": 0.92,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "rows": [
+        {
+          "question": "Which way does motor M-2 rotate from the fan end?",
+          "wanted": "motor-m2",
+          "hits": [
+            "motor-m2",
+            "estop",
+            "motor-m1",
+            "coupling-c2",
+            "spare-motor"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "What design pressure is line A rated for?",
+          "wanted": "pipe-a",
+          "hits": [
+            "pipe-a",
+            "sensor-s2",
+            "filter-f1",
+            "pipe-b",
+            "gauge-g5"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "How thick is the insulation on the condensate line?",
+          "wanted": "pipe-b",
+          "hits": [
+            "pipe-b",
+            "sensor-s2",
+            "pipe-a",
+            "paint",
+            "permit"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "What supply voltage does PLC rack 1 use?",
+          "wanted": "plc-1",
+          "hits": [
+            "plc-1",
+            "tag",
+            "radio",
+            "gasket"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "How long before the operator screen times out?",
+          "wanted": "hmi-1",
+          "hits": [
+            "valve-v4",
+            "hmi-1",
+            "alarm-vib"
+          ],
+          "rank": 2,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "Does pressing the emergency stop vent tank T-9?",
+          "wanted": "estop",
+          "hits": [
+            "estop",
+            "tank-t9",
+            "start-seq",
+            "gas",
+            "pump-p7"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "What noise limit is posted for the pump room?",
+          "wanted": "ppe",
+          "hits": [
+            "ppe",
+            "pump-p7",
+            "light",
+            "pump-p3",
+            "valve-v4"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "Which oil grade goes in the small hydraulic power pack?",
+          "wanted": "oil-32",
+          "hits": [
+            "oil-32",
+            "bearing-b8",
+            "estop",
+            "oil-46",
+            "bolt-spec"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "How much oil does the gearbox hold?",
+          "wanted": "oil-46",
+          "hits": [
+            "oil-46",
+            "oil-32"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "What impeller clearance is set on pump P-3?",
+          "wanted": "impeller",
+          "hits": [
+            "impeller",
+            "pump-p3",
+            "sensor-s2",
+            "alarm-temp",
+            "spare-seal"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "In the stop sequence, when is valve V-4 closed?",
+          "wanted": "stop-seq",
+          "hits": [
+            "stop-seq",
+            "start-seq",
+            "valve-v4",
+            "pump-p7",
+            "estop"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "Where is a latched vibration alarm acknowledged?",
+          "wanted": "alarm-vib",
+          "hits": [
+            "alarm-vib",
+            "sensor-s12",
+            "alarm-temp"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "Where is spare motor SM-15 stored?",
+          "wanted": "spare-motor",
+          "hits": [
+            "spare-motor",
+            "motor-m1",
+            "hmi-1",
+            "pump-p3",
+            "motor-m2"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "What torque is wrench TW-1 set to for the P-7 coupling bolts?",
+          "wanted": "torque-wrench",
+          "hits": [
+            "torque-wrench",
+            "pump-p7",
+            "valve-v4",
+            "lockout",
+            "npsh"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "What size and grade are the C-2 coupling bolts?",
+          "wanted": "bolt-spec",
+          "hits": [
+            "bolt-spec",
+            "coupling-c2",
+            "torque-wrench",
+            "bearing-b8"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "Which RAL colour is used on repaired line A pipe?",
+          "wanted": "paint",
+          "hits": [
+            "paint",
+            "sensor-s2",
+            "pipe-a",
+            "pipe-b",
+            "oil-32"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "What equipment tag is assigned to pump P-7?",
+          "wanted": "tag",
+          "hits": [
+            "tag",
+            "pump-p7",
+            "valve-v4",
+            "lockout",
+            "npsh"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "What time does the night shift start?",
+          "wanted": "shift",
+          "hits": [
+            "shift",
+            "start-seq"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "How long must the fire watch stay after hot work on line A?",
+          "wanted": "permit",
+          "hits": [
+            "permit",
+            "valve-v4",
+            "sensor-s2",
+            "filter-f1",
+            "pipe-a"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "Is the area around tank T-9 classed as a confined space?",
+          "wanted": "gas",
+          "hits": [
+            "gas",
+            "tank-t9",
+            "estop",
+            "start-seq",
+            "tag"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "What checks are required before entering the condensate pit?",
+          "wanted": "pit",
+          "hits": [
+            "pit",
+            "valve-v4",
+            "pipe-b",
+            "ppe",
+            "npsh"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "How long does the pump-room emergency lighting last?",
+          "wanted": "light",
+          "hits": [
+            "light",
+            "ppe",
+            "pump-p7",
+            "pump-p3",
+            "valve-v4"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "Which channel do the maintenance radios use?",
+          "wanted": "radio",
+          "hits": [
+            "radio",
+            "tag",
+            "gasket"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "What gasket is fitted on line A flanges?",
+          "wanted": "gasket",
+          "hits": [
+            "gasket",
+            "sensor-s2",
+            "pipe-a",
+            "pipe-b",
+            "paint"
+          ],
+          "rank": 1,
+          "matches": [
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical",
+            "lexical"
+          ]
+        },
+        {
+          "question": "Where is logbook LB-3 kept?",
+          "wanted": "logbook",
+          "hits": [
+            "shift",
+            "logbook"
+          ],
+          "rank": 2,
+          "matches": [
+            "lexical",
+            "lexical"
+          ]
+        }
+      ]
+    },
+    "dense": {
+      "recall_at_1": 0.96,
+      "recall_at_3": 1.0,
+      "recall_at_5": 1.0,
+      "rows": [
+        {
+          "question": "Which way does motor M-2 rotate from the fan end?",
+          "wanted": "motor-m2",
+          "hits": [
+            "motor-m2",
+            "spare-motor",
+            "motor-m1",
+            "estop",
+            "valve-v4"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "What design pressure is line A rated for?",
+          "wanted": "pipe-a",
+          "hits": [
+            "pipe-a",
+            "sensor-s2",
+            "drawing",
+            "gauge-g5",
+            "pipe-b"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "How thick is the insulation on the condensate line?",
+          "wanted": "pipe-b",
+          "hits": [
+            "pipe-b",
+            "winter",
+            "pipe-a",
+            "drawing",
+            "motor-m1"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "What supply voltage does PLC rack 1 use?",
+          "wanted": "plc-1",
+          "hits": [
+            "plc-1",
+            "motor-m1",
+            "oil-32",
+            "radio",
+            "torque-wrench"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "How long before the operator screen times out?",
+          "wanted": "hmi-1",
+          "hits": [
+            "hmi-1",
+            "shift",
+            "permit",
+            "light",
+            "alarm-vib"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "Does pressing the emergency stop vent tank T-9?",
+          "wanted": "estop",
+          "hits": [
+            "estop",
+            "start-seq",
+            "gas",
+            "stop-seq",
+            "tank-t9"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "What noise limit is posted for the pump room?",
+          "wanted": "ppe",
+          "hits": [
+            "ppe",
+            "pump-p7",
+            "light",
+            "sensor-s2",
+            "duty"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "Which oil grade goes in the small hydraulic power pack?",
+          "wanted": "oil-32",
+          "hits": [
+            "oil-32",
+            "oil-46",
+            "spare-seal",
+            "pump-p3",
+            "bearing-b8"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "How much oil does the gearbox hold?",
+          "wanted": "oil-46",
+          "hits": [
+            "oil-46",
+            "oil-32",
+            "bearing-b8",
+            "tank-t9",
+            "pump-p7"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "What impeller clearance is set on pump P-3?",
+          "wanted": "impeller",
+          "hits": [
+            "impeller",
+            "npsh",
+            "sensor-s2",
+            "spare-seal",
+            "duty"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "In the stop sequence, when is valve V-4 closed?",
+          "wanted": "stop-seq",
+          "hits": [
+            "valve-v4",
+            "stop-seq",
+            "start-seq",
+            "estop",
+            "lockout"
+          ],
+          "rank": 2,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "Where is a latched vibration alarm acknowledged?",
+          "wanted": "alarm-vib",
+          "hits": [
+            "alarm-vib",
+            "sensor-s12",
+            "alarm-temp",
+            "logbook",
+            "pump-p3"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "Where is spare motor SM-15 stored?",
+          "wanted": "spare-motor",
+          "hits": [
+            "spare-motor",
+            "pump-p3",
+            "coupling-c2",
+            "motor-m1",
+            "oil-46"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "What torque is wrench TW-1 set to for the P-7 coupling bolts?",
+          "wanted": "torque-wrench",
+          "hits": [
+            "torque-wrench",
+            "bolt-spec",
+            "pump-p7",
+            "duty",
+            "npsh"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "What size and grade are the C-2 coupling bolts?",
+          "wanted": "bolt-spec",
+          "hits": [
+            "bolt-spec",
+            "coupling-c2",
+            "torque-wrench",
+            "pipe-a",
+            "gasket"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "Which RAL colour is used on repaired line A pipe?",
+          "wanted": "paint",
+          "hits": [
+            "paint",
+            "drawing",
+            "pipe-b",
+            "pipe-a",
+            "gasket"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "What equipment tag is assigned to pump P-7?",
+          "wanted": "tag",
+          "hits": [
+            "tag",
+            "vendor",
+            "duty",
+            "npsh",
+            "pump-p3"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "What time does the night shift start?",
+          "wanted": "shift",
+          "hits": [
+            "shift",
+            "hmi-1",
+            "light",
+            "permit",
+            "radio"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "How long must the fire watch stay after hot work on line A?",
+          "wanted": "permit",
+          "hits": [
+            "permit",
+            "winter",
+            "hmi-1",
+            "light",
+            "shift"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "Is the area around tank T-9 classed as a confined space?",
+          "wanted": "gas",
+          "hits": [
+            "gas",
+            "tank-t9",
+            "estop",
+            "start-seq",
+            "ppe"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "What checks are required before entering the condensate pit?",
+          "wanted": "pit",
+          "hits": [
+            "pit",
+            "pipe-b",
+            "gas",
+            "valve-v4",
+            "sensor-s2"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "How long does the pump-room emergency lighting last?",
+          "wanted": "light",
+          "hits": [
+            "light",
+            "relay-r2",
+            "ppe",
+            "permit",
+            "hmi-1"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "Which channel do the maintenance radios use?",
+          "wanted": "radio",
+          "hits": [
+            "radio",
+            "tag",
+            "permit",
+            "plc-1",
+            "breaker-q1"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "What gasket is fitted on line A flanges?",
+          "wanted": "gasket",
+          "hits": [
+            "gasket",
+            "pump-p3",
+            "bolt-spec",
+            "spare-seal",
+            "torque-wrench"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        },
+        {
+          "question": "Where is logbook LB-3 kept?",
+          "wanted": "logbook",
+          "hits": [
+            "logbook",
+            "shift",
+            "pump-p3",
+            "plc-1",
+            "spare-motor"
+          ],
+          "rank": 1,
+          "matches": [
+            "dense",
+            "dense",
+            "dense",
+            "dense",
+            "dense"
+          ]
+        }
+      ]
+    },
+    "hybrid": {
+      "recall_at_1": 0.68,
+      "recall_at_3": 0.92,
+      "recall_at_5": 0.96,
+      "rows": [
+        {
+          "question": "Which way does motor M-2 rotate from the fan end?",
+          "wanted": "motor-m2",
+          "hits": [
+            "motor-m2",
+            "estop",
+            "spare-motor",
+            "motor-m1",
+            "coupling-c2"
+          ],
+          "rank": 1,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "What design pressure is line A rated for?",
+          "wanted": "pipe-a",
+          "hits": [
+            "pipe-a",
+            "sensor-s2",
+            "pipe-b",
+            "gauge-g5",
+            "permit"
+          ],
+          "rank": 1,
+          "matches": [
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "How thick is the insulation on the condensate line?",
+          "wanted": "pipe-b",
+          "hits": [
+            "pipe-b",
+            "pipe-a",
+            "drawing",
+            "winter",
+            "sensor-s2"
+          ],
+          "rank": 1,
+          "matches": [
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "What supply voltage does PLC rack 1 use?",
+          "wanted": "plc-1",
+          "hits": [
+            "plc-1",
+            "tag",
+            "gasket",
+            "radio",
+            "motor-m1"
+          ],
+          "rank": 1,
+          "matches": [
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "How long before the operator screen times out?",
+          "wanted": "hmi-1",
+          "hits": [
+            "hmi-1",
+            "alarm-vib",
+            "valve-v4",
+            "drawing",
+            "gauge-g5"
+          ],
+          "rank": 1,
+          "matches": [
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "Does pressing the emergency stop vent tank T-9?",
+          "wanted": "estop",
+          "hits": [
+            "tank-t9",
+            "estop",
+            "start-seq",
+            "gas",
+            "stop-seq"
+          ],
+          "rank": 2,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "What noise limit is posted for the pump room?",
+          "wanted": "ppe",
+          "hits": [
+            "ppe",
+            "pump-p7",
+            "light",
+            "npsh",
+            "sensor-s12"
+          ],
+          "rank": 1,
+          "matches": [
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "Which oil grade goes in the small hydraulic power pack?",
+          "wanted": "oil-32",
+          "hits": [
+            "oil-32",
+            "oil-46",
+            "bearing-b8",
+            "bolt-spec",
+            "estop"
+          ],
+          "rank": 1,
+          "matches": [
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "How much oil does the gearbox hold?",
+          "wanted": "oil-46",
+          "hits": [
+            "oil-46",
+            "oil-32",
+            "tank-t9",
+            "pump-p7",
+            "motor-m2"
+          ],
+          "rank": 1,
+          "matches": [
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "What impeller clearance is set on pump P-3?",
+          "wanted": "impeller",
+          "hits": [
+            "pump-p3",
+            "sensor-s2",
+            "impeller",
+            "alarm-temp",
+            "spare-seal"
+          ],
+          "rank": 3,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "In the stop sequence, when is valve V-4 closed?",
+          "wanted": "stop-seq",
+          "hits": [
+            "valve-v4",
+            "start-seq",
+            "stop-seq",
+            "estop",
+            "pump-p7"
+          ],
+          "rank": 3,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "Where is a latched vibration alarm acknowledged?",
+          "wanted": "alarm-vib",
+          "hits": [
+            "alarm-vib",
+            "sensor-s12",
+            "alarm-temp",
+            "logbook",
+            "gas"
+          ],
+          "rank": 1,
+          "matches": [
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "Where is spare motor SM-15 stored?",
+          "wanted": "spare-motor",
+          "hits": [
+            "spare-motor",
+            "motor-m1",
+            "pump-p3",
+            "hmi-1",
+            "motor-m2"
+          ],
+          "rank": 1,
+          "matches": [
+            "equipment-code",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "What torque is wrench TW-1 set to for the P-7 coupling bolts?",
+          "wanted": "torque-wrench",
+          "hits": [
+            "torque-wrench",
+            "pump-p7",
+            "valve-v4",
+            "lockout",
+            "npsh"
+          ],
+          "rank": 1,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "What size and grade are the C-2 coupling bolts?",
+          "wanted": "bolt-spec",
+          "hits": [
+            "coupling-c2",
+            "bolt-spec",
+            "torque-wrench",
+            "bearing-b8",
+            "pipe-a"
+          ],
+          "rank": 2,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "Which RAL colour is used on repaired line A pipe?",
+          "wanted": "paint",
+          "hits": [
+            "paint",
+            "drawing",
+            "pipe-b",
+            "pipe-a",
+            "permit"
+          ],
+          "rank": 1,
+          "matches": [
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "What equipment tag is assigned to pump P-7?",
+          "wanted": "tag",
+          "hits": [
+            "pump-p7",
+            "valve-v4",
+            "lockout",
+            "npsh",
+            "duty"
+          ],
+          "rank": null,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code"
+          ]
+        },
+        {
+          "question": "What time does the night shift start?",
+          "wanted": "shift",
+          "hits": [
+            "start-seq",
+            "shift",
+            "permit",
+            "radio",
+            "pump-p3"
+          ],
+          "rank": 2,
+          "matches": [
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "How long must the fire watch stay after hot work on line A?",
+          "wanted": "permit",
+          "hits": [
+            "permit",
+            "pipe-a",
+            "winter",
+            "filter-f1",
+            "sensor-s2"
+          ],
+          "rank": 1,
+          "matches": [
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "Is the area around tank T-9 classed as a confined space?",
+          "wanted": "gas",
+          "hits": [
+            "tank-t9",
+            "estop",
+            "start-seq",
+            "gas",
+            "tag"
+          ],
+          "rank": 4,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "equipment-code",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "What checks are required before entering the condensate pit?",
+          "wanted": "pit",
+          "hits": [
+            "pit",
+            "pipe-b",
+            "valve-v4",
+            "gas",
+            "ppe"
+          ],
+          "rank": 1,
+          "matches": [
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "How long does the pump-room emergency lighting last?",
+          "wanted": "light",
+          "hits": [
+            "light",
+            "sensor-s12",
+            "ppe",
+            "pump-p7",
+            "sensor-s2"
+          ],
+          "rank": 1,
+          "matches": [
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "Which channel do the maintenance radios use?",
+          "wanted": "radio",
+          "hits": [
+            "radio",
+            "tag",
+            "gasket",
+            "permit",
+            "oil-32"
+          ],
+          "rank": 1,
+          "matches": [
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "What gasket is fitted on line A flanges?",
+          "wanted": "gasket",
+          "hits": [
+            "gasket",
+            "drawing",
+            "permit",
+            "pipe-b",
+            "sensor-s2"
+          ],
+          "rank": 1,
+          "matches": [
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        },
+        {
+          "question": "Where is logbook LB-3 kept?",
+          "wanted": "logbook",
+          "hits": [
+            "shift",
+            "logbook",
+            "pump-p3",
+            "spare-motor",
+            "tank-t9"
+          ],
+          "rank": 2,
+          "matches": [
+            "equipment-code",
+            "equipment-code",
+            "hybrid",
+            "hybrid",
+            "hybrid"
+          ]
+        }
+      ]
+    }
+  },
+  "unanswerable": [
+    {
+      "question": "What is the canteen wifi password?",
+      "hybrid_hits": [
+        "hmi-1",
+        "lockout",
+        "tank-t9"
+      ],
+      "expected_note": null
+    },
+    {
+      "question": "Who is the plant manager on duty today?",
+      "hybrid_hits": [
+        "npsh",
+        "duty",
+        "permit"
+      ],
+      "expected_note": null
+    },
+    {
+      "question": "What is the spare-parts price of pump P-7?",
+      "hybrid_hits": [
+        "pump-p7",
+        "valve-v4",
+        "lockout"
+      ],
+      "expected_note": null
+    }
+  ],
+  "seconds": 12.351,
+  "note": "Recall is whether the labelled note is in the top k. It is not answer accuracy. Exact equipment-code matches are placed ahead of dense neighbours.",
+  "date": "2026-12-06T00:16:56.985484+00:00",
+  "base_commit": "4849424fd0cd0fcb392d34709b6cb378bed979fb"
+}

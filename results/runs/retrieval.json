@@ -1,0 +1,254 @@
+{
+  "embedding": "sha256-bag-of-words",
+  "preprocessing": "lowercase tokens, drop stopwords and one-character tokens, L2-normalized 384-d hash",
+  "corpus_documents": 48,
+  "chunking": "one note is one document",
+  "queries": 20,
+  "recall_at_1": 0.85,
+  "recall_at_3": 1.0,
+  "recall_at_5": 1.0,
+  "metric": "the labelled note id is inside the top k. This is not answer accuracy.",
+  "failures": [],
+  "rows": [
+    {
+      "question": "What is the torque limit of pump P-7?",
+      "wanted": "pump-p7",
+      "hits": [
+        "pump-p7",
+        "ppe",
+        "torque-wrench",
+        "npsh",
+        "alarm-temp"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Which seal kit does pump P-3 use?",
+      "wanted": "pump-p3",
+      "hits": [
+        "pump-p3",
+        "spare-seal",
+        "torque-wrench",
+        "tag",
+        "pump-p7"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Which way does valve V-4 turn to open?",
+      "wanted": "valve-v4",
+      "hits": [
+        "valve-v4",
+        "start-seq",
+        "relay-r2",
+        "shift",
+        "pit"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "At what vibration does sensor S-12 alarm?",
+      "wanted": "sensor-s12",
+      "hits": [
+        "alarm-vib",
+        "sensor-s12",
+        "alarm-temp",
+        "sensor-s2",
+        "permit"
+      ],
+      "rank": 2
+    },
+    {
+      "question": "What temperature warning does sensor S-2 use?",
+      "wanted": "sensor-s2",
+      "hits": [
+        "sensor-s2",
+        "alarm-temp",
+        "sensor-s12",
+        "gasket",
+        "tag"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "How often is bearing B-8 greased?",
+      "wanted": "bearing-b8",
+      "hits": [
+        "bearing-b8",
+        "torque-wrench",
+        "pump-p7",
+        "start-seq",
+        "revision"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "When is filter F-1 changed?",
+      "wanted": "filter-f1",
+      "hits": [
+        "filter-f1",
+        "npsh",
+        "duty",
+        "ppe",
+        "paint"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "What is the full-load current of motor M-1?",
+      "wanted": "motor-m1",
+      "hits": [
+        "motor-m1",
+        "estop",
+        "motor-m2",
+        "winter",
+        "spare-motor"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "How many litres does tank T-9 hold?",
+      "wanted": "tank-t9",
+      "hits": [
+        "tank-t9",
+        "start-seq",
+        "relay-r2",
+        "oil-46",
+        "gas"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "What is the certificate number for gauge G-5?",
+      "wanted": "gauge-g5",
+      "hits": [
+        "gauge-g5",
+        "bearing-b8",
+        "tag",
+        "start-seq",
+        "permit"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "When does relay R-2 trip?",
+      "wanted": "relay-r2",
+      "hits": [
+        "relay-r2",
+        "pump-p3",
+        "pipe-b",
+        "spare-seal",
+        "paint"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "What is the rating of breaker Q-1?",
+      "wanted": "breaker-q1",
+      "hits": [
+        "lockout",
+        "breaker-q1",
+        "permit",
+        "pipe-b",
+        "shift"
+      ],
+      "rank": 2
+    },
+    {
+      "question": "What NPSH does pump P-7 require?",
+      "wanted": "npsh",
+      "hits": [
+        "npsh",
+        "pump-p7",
+        "vendor",
+        "alarm-temp",
+        "lockout"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "What is the duty point of pump P-7?",
+      "wanted": "duty",
+      "hits": [
+        "npsh",
+        "duty",
+        "pump-p7",
+        "vendor",
+        "alarm-temp"
+      ],
+      "rank": 2
+    },
+    {
+      "question": "When do you confirm tank T-9 is above 150 litres?",
+      "wanted": "start-seq",
+      "hits": [
+        "start-seq",
+        "tank-t9",
+        "relay-r2",
+        "gasket",
+        "gas"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Where is hasp H-6 used?",
+      "wanted": "lockout",
+      "hits": [
+        "lockout",
+        "oil-32",
+        "pipe-b",
+        "impeller",
+        "light"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "What is the radial alignment limit for coupling C-2?",
+      "wanted": "coupling-c2",
+      "hits": [
+        "coupling-c2",
+        "bolt-spec",
+        "ppe",
+        "torque-wrench",
+        "logbook"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Which revision of PID-14 is current?",
+      "wanted": "drawing",
+      "hits": [
+        "drawing",
+        "revision",
+        "motor-m1",
+        "relay-r2",
+        "gauge-g5"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "Which purchase order supplied pump P-7?",
+      "wanted": "vendor",
+      "hits": [
+        "vendor",
+        "spare-seal",
+        "pump-p7",
+        "npsh",
+        "alarm-temp"
+      ],
+      "rank": 1
+    },
+    {
+      "question": "When is trace heating on line B enabled?",
+      "wanted": "winter",
+      "hits": [
+        "winter",
+        "motor-m2",
+        "estop",
+        "permit",
+        "drawing"
+      ],
+      "rank": 1
+    }
+  ]
+}
