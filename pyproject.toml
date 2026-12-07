@@ -17,6 +17,9 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+rag = [
+  "fastembed",
+]
 cuda = [
   "nvidia-cublas-cu12==12.9.3.13",
   "nvidia-cuda-nvrtc-cu12==12.9.86",
